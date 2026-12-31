@@ -4,7 +4,7 @@ Publisher: Splunk Community <br>
 Connector Version: 2.0.2 <br>
 Product Vendor: FireMon <br>
 Product Name: Security Manager <br>
-Minimum Product Version: 5.3.4
+Minimum Product Version: 7.0.0
 
 This App exposes various FireMon Security Manager API endpoints as actions
 
