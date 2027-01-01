@@ -1,4 +1,4 @@
-# File: firemonsecuritymanager_connector.py
+# This source file is firemonsecuritymanager_connector.py.
 #
 # Copyright (c) 2022-2026 Splunk Inc.
 #
@@ -169,8 +169,6 @@ class FiremonSecurityManagerConnector(BaseConnector):
 
     def _make_rest_call(self, endpoint, action_result, method="get", **kwargs):
         # **kwargs can be any additional parameters that requests.request accepts
-
-        # config = self.get_config()
 
         resp_json = None
 
